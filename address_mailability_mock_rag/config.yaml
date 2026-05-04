@@ -1,0 +1,42 @@
+# file: config.yaml
+#
+# This project uses MOCK data by default.
+# Before running against your AI Server, edit the ai_server values below.
+
+ai_server:
+  # OpenAI-compatible AI Server base URL.
+  # Example real value: "https://api.openai.com/v1"
+  # Default placeholder below will intentionally stop the script and nudge you to edit this file.
+  base_url: "REPLACE_WITH_AI_SERVER_BASE_URL"
+
+  # API key for your AI Server.
+  # Example real value: "sk-your-real-or-internal-token-here"
+  # Do not commit a real API key to GitHub. Use this mock value for GitHub/demo use.
+  api_key: "REPLACE_WITH_YOUR_API_KEY"
+
+  # Model name exposed by your AI Server.
+  # Example real value: "oss-120b"
+  # Default placeholder below will intentionally stop the script and nudge you to edit this file.
+  default_model: "REPLACE_WITH_MODEL_NAME"
+
+retrieval:
+  # Number of similar human-labeled examples to retrieve for each held-out row.
+  # Example: 6
+  top_k: 6
+
+  # Fraction of mock_reference_examples.csv used as held-out evaluation/test rows.
+  # Example: 0.20 means 20% evaluation rows and 80% RAG reference examples.
+  sample_frac: 0.20
+
+  # Random seed for reproducible mock train/test split.
+  # Example: 42
+  random_seed: 42
+
+paths:
+  # Mock reference dataset containing human-labeled examples and expected cleaned outputs.
+  # Example: data/mock_reference_examples.csv
+  reference_examples: data/mock_reference_examples.csv
+
+  # Evaluation output written by the pipeline.
+  # Example: data/mock_evaluation_results.csv
+  evaluation_results: data/mock_evaluation_results.csv

@@ -1,0 +1,51 @@
+example_id,raw_address,mailability_label,cleaned_address_expected,needs_human_review,human_reason
+1,1500 E Medical Center Dr SPC 5378,valid_as_is,1500 E Medical Center Dr SPC 5378,FALSE,Campus address with mail code is complete.
+2,1500 E Medical Center Dr Room 2101,valid_as_is,1500 E Medical Center Dr Room 2101,FALSE,Room number is clear and usable.
+3,1500 E Medical Center Dr Ste 2200,valid_as_is,1500 E Medical Center Dr Ste 2200,FALSE,Suite is clear and usable.
+4,1500 E Medical Center Dr Floor 3,valid_as_is,1500 E Medical Center Dr Floor 3,FALSE,Floor detail is clear.
+5,1500 E Medical Center Dr Bldg B,valid_as_is,1500 E Medical Center Dr Bldg B,FALSE,Building detail is usable.
+6,"ATTN Jane Smith, 1500 E Medical Center Dr SPC 5378",fixable,1500 E Medical Center Dr SPC 5378,FALSE,Remove ATTN/person name; address remains complete.
+7,"1500 E Medical Center Dr SPC 5378, call before delivery",fixable,1500 E Medical Center Dr SPC 5378,FALSE,Remove delivery instruction; address remains complete.
+8,1500 E Medical Center Dr Room 2101 or 2103,missing_too_much,,TRUE,Two possible rooms; do not guess.
+9,Office of Dr. Patel - 1500 E Medical Center Dr,fixable,1500 E Medical Center Dr,FALSE,Remove office/person text.
+10,1500 E Medical Center Dr Ste ???,missing_too_much,,TRUE,Suite is unknown.
+11,9500 Euclid Ave Mail Code A90,valid_as_is,9500 Euclid Ave Mail Code A90,FALSE,Mail code is clear and usable.
+12,9500 Euclid Ave Ste A120,valid_as_is,9500 Euclid Ave Ste A120,FALSE,Suite is clear and usable.
+13,9500 Euclid Ave Desk A14,valid_as_is,9500 Euclid Ave Desk A14,FALSE,Desk number is usable.
+14,9500 Euclid Ave Floor 6,valid_as_is,9500 Euclid Ave Floor 6,FALSE,Floor is clear and usable.
+15,9500 Euclid Ave Room J3-112,valid_as_is,9500 Euclid Ave Room J3-112,FALSE,Room is clear and usable.
+16,"9500 Euclid Ave Mail Code A90, internal routing only",fixable,9500 Euclid Ave Mail Code A90,FALSE,Remove routing note; mail code remains.
+17,9500 Euclid Ave Ste A120 maybe A210,missing_too_much,,TRUE,Conflicting suite values.
+18,ATTN Trials Office 9500 Euclid Ave,fixable,9500 Euclid Ave,FALSE,Remove ATTN department; base address remains complete.
+19,"9500 Euclid Ave, ask front desk where lab moved",missing_too_much,,TRUE,Lab has moved; current location is uncertain.
+20,9500 Euclid Ave Room J3-112 old?,missing_too_much,,TRUE,Address contains uncertainty about whether room is current.
+21,3400 Spruce St,valid_as_is,3400 Spruce St,FALSE,Base address is complete.
+22,3400 Spruce St Floor 2,valid_as_is,3400 Spruce St Floor 2,FALSE,Floor is clear and usable.
+23,3400 Spruce St Room 2W15,valid_as_is,3400 Spruce St Room 2W15,FALSE,Room is clear and usable.
+24,3400 Spruce St Ste 220,valid_as_is,3400 Spruce St Ste 220,FALSE,Suite is clear and usable.
+25,3400 Spruce St Dept Oncology,valid_as_is,3400 Spruce St Dept Oncology,FALSE,Department is usable.
+26,3400 Spruce St c/o Dr. Green,fixable,3400 Spruce St,FALSE,Remove c/o person; base address is complete.
+27,3400 Spruce St Floor 2 research only no clinic,fixable,3400 Spruce St Floor 2,FALSE,Remove operational comment; floor remains.
+28,3400 Spruce St Room 2W15 or 2W16,missing_too_much,,TRUE,Ambiguous room.
+29,3400 Spruce St send samples here,fixable,3400 Spruce St,FALSE,Remove operational instruction.
+30,3400 Spruce St Dept Oncology OLD,missing_too_much,,TRUE,OLD flag means current location is uncertain.
+31,1275 York Ave Rm C-123,valid_as_is,1275 York Ave Rm C-123,FALSE,Room is clear and usable.
+32,1275 York Ave Box 124,valid_as_is,1275 York Ave Box 124,FALSE,Box number is clear and usable.
+33,1275 York Ave Floor 10,valid_as_is,1275 York Ave Floor 10,FALSE,Floor detail is clear.
+34,1275 York Ave Ste 1002,valid_as_is,1275 York Ave Ste 1002,FALSE,Suite is clear and usable.
+35,1275 York Ave Lab C-501,valid_as_is,1275 York Ave Lab C-501,FALSE,Lab unit is clear and usable.
+36,1275 York Ave Rm C-123 / freezer room,fixable,1275 York Ave Rm C-123,FALSE,Remove room-purpose comment.
+37,1275 York Ave Box 124 ATTN Trials Office,fixable,1275 York Ave Box 124,FALSE,Remove ATTN department.
+38,1275 York Ave Floor 10? or 11,missing_too_much,,TRUE,Ambiguous floor.
+39,1275 York Ave Ste 1002 formerly 1004,missing_too_much,,TRUE,Conflicting historical suite.
+40,1275 York Ave Lab C-501 for freezer access,fixable,1275 York Ave Lab C-501,FALSE,Remove access-purpose comment; lab remains.
+41,75 Francis St,valid_as_is,75 Francis St,FALSE,Base address is complete.
+42,75 Francis St Floor 5,valid_as_is,75 Francis St Floor 5,FALSE,Floor is clear and usable.
+43,75 Francis St Room PBB-A4,valid_as_is,75 Francis St Room PBB-A4,FALSE,Room is clear and usable.
+44,75 Francis St Ste 501,valid_as_is,75 Francis St Ste 501,FALSE,Suite is clear and usable.
+45,75 Francis St Building A,valid_as_is,75 Francis St Building A,FALSE,Building detail is usable.
+46,75 Francis St no longer valid,missing_too_much,,TRUE,Address is explicitly marked no longer valid.
+47,75 Francis St Floor five-ish,missing_too_much,,TRUE,Floor is informal/uncertain.
+48,75 Francis St Room PBB-A4 maybe PBB-A5,missing_too_much,,TRUE,Conflicting room values.
+49,75 Francis St Ste TBA,missing_too_much,,TRUE,Suite is to be determined and cannot be guessed.
+50,75 Francis St Building A ask front desk,fixable,75 Francis St Building A,FALSE,Remove instruction; building remains usable.

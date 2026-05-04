@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# Keep mock config committed if desired, but do not commit a config with real API keys.
+# config.yaml
