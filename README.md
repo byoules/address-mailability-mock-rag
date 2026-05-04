@@ -6,6 +6,8 @@ This project evaluates whether an LLM can classify and clean messy `raw_address`
 
 The pipeline is designed for an LLM accessed through an API, especially an OpenAI-compatible Chat Completions API. It can also work with local or self-hosted models if they expose an OpenAI-compatible `/v1` API.
 
+Note: I ran this with a local LLM (OpenAI's OSS 120B), however, I set this up so that it could be easily used via an API Call to GPT, Claude, Gemini models, etc. If data privacy is a concern, I definitely recommend going with local LLMs. 
+
 ### What it does
 
 1. Loads mock labeled examples from `data/mock_reference_examples.csv`.
